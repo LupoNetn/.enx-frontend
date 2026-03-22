@@ -1,0 +1,1 @@
+console.log("omo na you got set am up o")
